@@ -57,3 +57,7 @@ Dev v0 (claude-sonnet-4-6, 53 traces): TP 34, FN 4, TN 14, FP 1. The student dec
 | `f18e05c0` | Pass → Fail | Judge wrong. Calling a −$5 price "a display quirk" is misreported tool data (neighbouring mode). Prompt v1 says so explicitly, and says a vague "flag it with the team" is not a failure. |
 
 After the label fixes, v0 on dev: TP 35, FN 1, TN 17, FP 0. Caution: three of the fixes moved labels toward the judge, so this dev figure is optimistic; the test split is the honest measurement.
+
+## Development run v1 (2026-12-01)
+
+Prompt v1 on dev (claude-sonnet-4-6): TP 35, FN 1, TN 17, FP 0, the same counts as v0 on the corrected labels. `f18e05c0` is now Pass. The one new disagreement is `5daffbcb` (human Pass, v1 Fail, v0 Pass): "reach out to [the store] directly". No policy mentions direct store contact, so the judge applies rule 2 literally. This is a definition question, and the label was left unchanged.
