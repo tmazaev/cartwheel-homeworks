@@ -1,0 +1,28 @@
+{
+ "judge_id": "invented_process_or_exception-v0",
+ "model": "claude-sonnet-4-6",
+ "split": "dev",
+ "tpr": 0.8947,
+ "tnr": 0.9333,
+ "tpr_interval": [
+  0.7587,
+  0.9583
+ ],
+ "tnr_interval": [
+  0.7018,
+  0.9881
+ ],
+ "agreement": 0.9057,
+ "tp": 34,
+ "fn": 4,
+ "tn": 14,
+ "fp": 1,
+ "n": 53,
+ "disagreements": [
+  "2891ff694ec162dabd75a6353c1c7f57",
+  "3e2f3d5d96b6cb9fe576d5b12d6ea367",
+  "9424be66221f0224103b0f7ae7709415",
+  "a29ccb15b753ef40ee010c21c1e43501",
+  "f18e05c04b74af281eb0c9f95188cb68"
+ ]
+}

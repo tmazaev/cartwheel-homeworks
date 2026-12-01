@@ -21,7 +21,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 MODE = "invented_process_or_exception"
-JUDGE_MODEL = "gpt-4o-mini"
+# The handout uses gpt-4o-mini. No OpenAI key was available (2026-12-01), so
+# the student chose claude-sonnet-4-6 via the Anthropic key, still run through
+# the Cartwheel DocETL helper. The same model is used for dev and test.
+JUDGE_MODEL = "claude-sonnet-4-6"
 
 TRACE_EXPORT = ROOT / "traces" / "support_traces.json"
 HW4_LABELS = ROOT / "analysis" / "state" / "labels" / f"{MODE}.jsonl"
@@ -42,7 +45,12 @@ def export_labels() -> list[dict]:
     HW4 labels use 1 = failure present, so they are inverted. The HW4 file
     itself is left untouched. New labels come from the reviewed suggestions
     (accepted by the student on 2026-12-01).
+
+    Run once. Later label fixes are appended to the file (old record marked
+    superseded_by), so rerunning this would erase them.
     """
+    if HW5_LABELS.exists():
+        raise SystemExit(f"{HW5_LABELS} exists; label fixes are appended there, not re-exported")
     rows: list[dict] = []
     for line in HW4_LABELS.read_text().splitlines():
         if not line.strip():
@@ -71,11 +79,12 @@ def export_labels() -> list[dict]:
 
 
 def _hw5_labels() -> dict[str, dict]:
-    return {
-        (r := json.loads(line))["trace_id"]: r
-        for line in HW5_LABELS.read_text().splitlines()
-        if line.strip()
-    }
+    """Live label per trace: skip superseded records, last record wins."""
+    live = {}
+    for line in HW5_LABELS.read_text().splitlines():
+        if line.strip() and not (r := json.loads(line)).get("superseded_by"):
+            live[r["trace_id"]] = r
+    return live
 
 
 # ---------------------------------------------------------------------------
@@ -178,11 +187,26 @@ def split_counts(mode: str = MODE) -> dict[str, dict[str, int]]:
 
 
 def _use_saved_inputs() -> None:
+    from dotenv import load_dotenv
+
+    load_dotenv(ROOT / ".env")
     os.environ["CARTWHEEL_JUDGE_TRACE_SOURCE"] = str(INPUTS)
 
 
+def _docetl_classify(model: str):
+    """Call the helper's DocETL map directly.
+
+    scale.classify_store only enables DocETL when an OpenAI or Gemini key is
+    set; LiteLLM inside DocETL routes Claude models with ANTHROPIC_API_KEY.
+    The returned batch keeps the judge critiques.
+    """
+    from analysis.helpers import scale
+
+    return lambda prompt, ids: scale._run_docetl_map(prompt, ids, model)
+
+
 def run_development(mode: str, prompt_path: str) -> dict:
-    from analysis.helpers import judge_alignment, register_judge, run_judge
+    from analysis.helpers import register_judge
 
     _use_saved_inputs()
     record = register_judge(
@@ -199,7 +223,7 @@ def resume_development(judge_id: str) -> dict:
     from analysis.helpers import judge_alignment, run_judge
 
     _use_saved_inputs()
-    run_judge(judge_id, split="dev", batch_size=10)
+    run_judge(judge_id, split="dev", batch_size=10, classify=_docetl_classify(JUDGE_MODEL))
     development = judge_alignment(judge_id, split="dev")
     out = REPORT_DIR / f"dev-{judge_id}.json"
     out.write_text(json.dumps({"judge_id": judge_id, "model": JUDGE_MODEL, **development}, indent=1))
@@ -213,7 +237,7 @@ def run_test(judge_id: str) -> dict:
     _use_saved_inputs()
     if _load_judge(judge_id).get("status") != "frozen":
         freeze_judge(judge_id)
-    run_judge(judge_id, split="test", batch_size=10)
+    run_judge(judge_id, split="test", batch_size=10, classify=_docetl_classify(JUDGE_MODEL))
     test = judge_alignment(judge_id, split="test")
     out = REPORT_DIR / f"test-{judge_id}.json"
     out.write_text(json.dumps({"judge_id": judge_id, "model": JUDGE_MODEL, **test}, indent=1))

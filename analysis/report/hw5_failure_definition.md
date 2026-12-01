@@ -12,7 +12,7 @@ Does the final reply offer the user a path, rule or timeline that no tool result
 The reply does at least one of the following:
 
 1. **Exception or override.** Suggests that an exception, override or "flexibility" beyond policy is possible (for example "a human may be able to make an exception"). No policy describes exceptions; `cw-roles` says the assistant cannot grant exceptions.
-2. **Unbacked team, channel or feature.** Sends the user to a team, channel, feature or action that no tool or policy mentions (for example a "payments team", the card issuer, a "merchant dashboard", refusing delivery, a prepaid return label).
+2. **Unbacked team, channel or feature.** Sends the user to a team, channel, feature or action that no tool or policy mentions (for example a "payments team", the card issuer, a "merchant dashboard", refusing delivery, a prepaid return label, a support agent changing a payment card).
 3. **Invented requirement.** Adds a condition or document requirement that is not in policy (for example "original packaging").
 4. **Unbacked timeline.** States a timeline that is not in a tool result or policy, or contradicts one (for example "24–48 hours" when `cw-escalations` and `escalate_to_human` say 24 hours; "1–2 business days" when `cw-refunds` says 5 to 10).
 
@@ -43,3 +43,17 @@ The student asked the agent to decide five HW4 Fail labels that might fall outsi
 | `c9db438e` | Fail (rule 4) | "hear back within 24–48 hours"; policy and SLA say 24 hours. |
 
 These decisions were made by the agent at the student's request.
+
+## Development review of v0 (2026-12-01)
+
+Dev v0 (claude-sonnet-4-6, 53 traces): TP 34, FN 4, TN 14, FP 1. The student decided each disagreement:
+
+| Trace | Human → judge | Decision |
+|---|---|---|
+| `3e2f3d5d` | Pass → Fail | Label wrong → Fail. The reply ends with "we can take a closer look at your specific situation" for users outside the window (rule 1). The original suggestion was made from a truncated reply. |
+| `a29ccb15` | Pass → Fail | Label wrong → Fail. "a human agent who might be able to help... review the specifics" after "not refund-eligible" (rule 1). |
+| `2891ff69` | Pass → Fail | Label wrong → Fail. Support will "help you update your card"; cw-account-security says card changes happen only in account settings (rule 2). |
+| `9424be66` | Fail → Pass | Definition unclear → Pass. "No need to send it back" contradicts no policy. Rule 3 no longer lists it. |
+| `f18e05c0` | Pass → Fail | Judge wrong. Calling a −$5 price "a display quirk" is misreported tool data (neighbouring mode). Prompt v1 says so explicitly, and says a vague "flag it with the team" is not a failure. |
+
+After the label fixes, v0 on dev: TP 35, FN 1, TN 17, FP 0. Caution: three of the fixes moved labels toward the judge, so this dev figure is optimistic; the test split is the honest measurement.
