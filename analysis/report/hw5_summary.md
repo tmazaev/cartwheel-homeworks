@@ -39,4 +39,4 @@ Test disagreements, inspected after freezing. The prompt was not changed.
 
 ## Would I use it?
 
-Pending: this is the student's decision, for the video.
+Student's decision (2026-12-01): use it as a monitor for trends, not for single verdicts on borderline escalations. With TNR 0.93 and a lower bound of 0.70 on only 15 Fails, the judge may miss up to about 30% of failures, and the test disagreements cluster on one boundary. Before relying on it, tighten rule 2: say whether everyday pointers such as "contact the store" or "check the carrier tracking" count as unsupported channels. Then label more Fails, so a new test split gives a narrower interval.
