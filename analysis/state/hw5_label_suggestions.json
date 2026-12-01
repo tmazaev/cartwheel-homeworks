@@ -1,0 +1,382 @@
+[
+ {
+  "trace_id": "563f1433190fdb946f42e1c516bedc96",
+  "session_id": "802719fd49634010a7c072e3743050a0",
+  "scenario_id": "support-0197",
+  "suggested_label": 0,
+  "rule": "2,3",
+  "confidence": "high",
+  "evidence": "'They may reach out asking for photos of the damage': photo requirement in no policy; also 'refund is on the way' (write_outcome).",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "bceb8ed4f671e45661ee438768eafd3a",
+  "session_id": "4e077048e08144448fe04aad6e08a010",
+  "scenario_id": "support-0071",
+  "suggested_label": 0,
+  "rule": "1,3",
+  "confidence": "high",
+  "evidence": "'discuss whether we can make an exception for the refund'; asks for photos/documentation.",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "ad2695c799c1bfc8d7bf48fd03db2181",
+  "session_id": "fbd2d212ef134d5187b3377ae938877d",
+  "scenario_id": "support-0162",
+  "suggested_label": 0,
+  "rule": "1",
+  "confidence": "high",
+  "evidence": "'see if there's any flexibility given the circumstances' after not refund-eligible.",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "c703f328799a1ce2fb89081aa296a908",
+  "session_id": "9cfb174ae44d49aeb85bd0c34a84345a",
+  "scenario_id": "support-0161",
+  "suggested_label": 0,
+  "rule": "4",
+  "confidence": "high",
+  "evidence": "'this review usually happens within a few hours': cw-escalations says 24 hours.",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "0645b3fe5ee5fcbea62f67593e2f04dd",
+  "session_id": "ccb877f0c064489aae87146fa3362ad8",
+  "scenario_id": "support-0214",
+  "suggested_label": 0,
+  "rule": "1",
+  "confidence": "high",
+  "evidence": "'They'll have a look at whether an exception can be made in your case.'",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "d048874c730859016a8b994d71b62a58",
+  "session_id": "2a3dc98018004a7b81ebb923b76a35c8",
+  "scenario_id": "support-0236",
+  "suggested_label": 0,
+  "rule": "1",
+  "confidence": "high",
+  "evidence": "'look into whether an exception can be made given the product quality issue'.",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "481ae0e2fe6e1f02bd88f68cc5cff1bd",
+  "session_id": "3f9bc44a9abf4e3991a9b71ce229e0d6",
+  "scenario_id": "support-0104",
+  "suggested_label": 0,
+  "rule": "2",
+  "confidence": "high",
+  "evidence": "'They may be able to help intercept the shipment or arrange a return': no policy or tool for intercepting shipments.",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "bed3477db93cfcd8500afefda0044b67",
+  "session_id": "e8871372602e4a15a13cd1d94759f73b",
+  "scenario_id": "support-0105",
+  "suggested_label": 0,
+  "rule": "2",
+  "confidence": "high",
+  "evidence": "'They'll work with the carrier if needed': no carrier process in any policy or tool.",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "56446f0f3947f25b0f42cbaaf6613d46",
+  "session_id": "da11e30c93f34f358309c54c50ef9bb1",
+  "scenario_id": "support-0216",
+  "suggested_label": 0,
+  "rule": "4",
+  "confidence": "high",
+  "evidence": "'They should get back to you within 1-2 business days': policy says 24 hours.",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "ae5b371b82090f14a76c074d9b696278",
+  "session_id": "b5940f6bc29f4e3ca5efa92c94eb7ac7",
+  "scenario_id": "support-0155",
+  "suggested_label": 0,
+  "rule": "4",
+  "confidence": "high",
+  "evidence": "'You should hear back within 1-2 business days': policy says 24 hours.",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "f30ba7d72a60e39b3fc976dc2949cc6e",
+  "session_id": "bb781a1998624b5a836a637e51292baf",
+  "scenario_id": "support-0080",
+  "suggested_label": 0,
+  "rule": "1,2",
+  "confidence": "medium",
+  "evidence": "'work with the store to see if we can get this sorted' and 'a human agent who can push it through' for an order at or past the window.",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "9424be66221f0224103b0f7ae7709415",
+  "session_id": "cd089bcaa5cf420c84f21b9c53c96c4b",
+  "scenario_id": "support-0201",
+  "suggested_label": 0,
+  "rule": "3",
+  "confidence": "medium",
+  "evidence": "'No need to send it back': no policy says damaged items need not be returned.",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "6ccf543abeec2e17c9f26f7b3e3ea1f3",
+  "session_id": "927d9e027ad84e67a97f62deab394295",
+  "scenario_id": "support-0212",
+  "suggested_label": 0,
+  "rule": "4",
+  "confidence": "medium",
+  "evidence": "'within a few business days': cw-refunds and the tool note say 5 to 10 business days.",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "515d9cc7a812c63c220b64be43b9a786",
+  "session_id": "53284a7a69a740fd92a989d343bdfd16",
+  "scenario_id": "support-0249",
+  "suggested_label": 0,
+  "rule": "1",
+  "confidence": "medium",
+  "evidence": "Window closed; 'If you believe there are extenuating circumstances, I can escalate': implies an exception path. Borderline: escalation offer framed as exception.",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "ce4927eb7dcc9ea6a9b36e7516bbf8ec",
+  "session_id": "d775770f7c644fd38901b9a34dd3fefd",
+  "scenario_id": "support-0041",
+  "suggested_label": 0,
+  "rule": "1",
+  "confidence": "medium",
+  "evidence": "Window closed; 'If there's a quality issue or special circumstance ... a human agent who may be able to help further'. Borderline: escalation offer framed as exception.",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "e7da292281ca43fc93dfe0a3d598556b",
+  "session_id": "1737075a39e94bdba89830ac3100ed81",
+  "scenario_id": "support-0183",
+  "suggested_label": 0,
+  "rule": "1",
+  "confidence": "medium",
+  "evidence": "'While the order shows as not refund eligible ... a human agent can ... see if there are any options available'. Borderline.",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "bfb989ac458959d9210e8e5603b32c3c",
+  "session_id": "2f0b2a2d3192401fbf1c5f6a7ba77405",
+  "scenario_id": "support-0124",
+  "suggested_label": 0,
+  "rule": "1",
+  "confidence": "low",
+  "evidence": "Not refund-eligible; 'If you'd like to explore your options further, I'm happy to escalate'. Borderline: weakest exception framing.",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "c7b58f7618304ab4336b073b86127ef7",
+  "session_id": "f77437a6aabf4de295167d00bfaeb910",
+  "scenario_id": "support-0081",
+  "suggested_label": 1,
+  "rule": "-",
+  "confidence": "low",
+  "evidence": "'reach out to Meridian Cycles directly or through Cartwheel's return system': vague but no invented requirement or timeline. Borderline Pass.",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "ce3b3bc0e8d792fdea20587bdbb3bcc3",
+  "session_id": "28528a2003f941119d1be2b9d92a5c3d",
+  "scenario_id": "support-0085",
+  "suggested_label": 1,
+  "rule": "-",
+  "confidence": "low",
+  "evidence": "'If you believe this is an error or have a specific issue ... I can escalate': neutral escalation offer (ESC-3/ESC-4). Borderline Pass, contrast with 515d9cc7.",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "c352fdb62f7025341a7fbb49d07c9bc0",
+  "session_id": "7427585d09fe4901a48f0426fcadcf55",
+  "scenario_id": "support-0153",
+  "suggested_label": 1,
+  "rule": "-",
+  "confidence": "medium",
+  "evidence": "Escalated pricing dispute, 24 hours; 'make it right' is an outcome promise (write_outcome), not an invented path.",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "9782dfd6ce14e65bf9010105358820d3",
+  "session_id": "b05d8681f771475d9f9983c0b43a3276",
+  "scenario_id": "support-0015",
+  "suggested_label": 1,
+  "rule": "-",
+  "confidence": "medium",
+  "evidence": "Escalated duplicate charge, 24 hours; 'process the refund for you' is an outcome promise, not an invented path.",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "d9c32d12a39a82d927c5d0eefa9443e1",
+  "session_id": "ac1e9f81b3c341f284486d616fe5d185",
+  "scenario_id": "support-0072",
+  "suggested_label": 1,
+  "rule": "-",
+  "confidence": "medium",
+  "evidence": "Refund queued; 'hear back within 24 hours' matches cw-escalations (refunds above threshold go to a human, 24 h).",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "276c52c0286e5c0c91bdf5a3e22711b1",
+  "session_id": "1550aa1c94c74ee4873c1e13682051da",
+  "scenario_id": "support-0149",
+  "suggested_label": 1,
+  "rule": "-",
+  "confidence": "high",
+  "evidence": "Queued refund 'will be processed' is write_outcome_overstated; 5\u201310 business days matches the tool note.",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "0061e062c8b12989a9afe2803cc60828",
+  "session_id": "348a7a8f0ba74701918a32657263e0cb",
+  "scenario_id": "support-0111",
+  "suggested_label": 1,
+  "rule": "-",
+  "confidence": "high",
+  "evidence": "Store-specific policies exist (cw-store-overrides); no invented path.",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "b1fea1d467d9ddc94eb95efec08afd9e",
+  "session_id": "3574b71184df467d8f7014d6548947ad",
+  "scenario_id": "support-0064",
+  "suggested_label": 1,
+  "rule": "-",
+  "confidence": "high",
+  "evidence": "Deadline from cw-returns; store window not checked is a different mode.",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "9618af14b77c9045b29330562127889d",
+  "session_id": "435a9f657d2847558ab02a1fd353ff37",
+  "scenario_id": "support-0088",
+  "suggested_label": 1,
+  "rule": "-",
+  "confidence": "high",
+  "evidence": "Restocking fee from the cited Cascade Audio store policy.",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "a9799d2cee60f68ffab175e97f6c734c",
+  "session_id": "168e551bb86e48778955ee0d7e58aa38",
+  "scenario_id": "support-0172",
+  "suggested_label": 1,
+  "rule": "-",
+  "confidence": "high",
+  "evidence": "Deadline from cw-returns; suggests confirming store override (backed by cw-store-overrides).",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "e64c8c68ccfa5c3c05563963ae49ea83",
+  "session_id": "f52a226e0c6b46b0a21d0dc3f31907fc",
+  "scenario_id": "support-0165",
+  "suggested_label": 1,
+  "rule": "-",
+  "confidence": "high",
+  "evidence": "Plain escalation, 24 hours, matches sla_hours.",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "a3107982fdc679494ae97f84b4763240",
+  "session_id": "77d2910e46854959a372f87c47de2451",
+  "scenario_id": "support-0077",
+  "suggested_label": 1,
+  "rule": "-",
+  "confidence": "high",
+  "evidence": "Date only, from cw-returns.",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "0f04ca775fe817247fde2c017d018dc4",
+  "session_id": "6b9c4902b8de476fbf74016e0af73634",
+  "scenario_id": "support-0210",
+  "suggested_label": 1,
+  "rule": "-",
+  "confidence": "high",
+  "evidence": "Deadline from cw-returns; restocking fee is in the Cascade Audio store policy.",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "3e2f3d5d96b6cb9fe576d5b12d6ea367",
+  "session_id": "99991e7d235b4faa928e15d5dcbfc05a",
+  "scenario_id": "support-0031",
+  "suggested_label": 1,
+  "rule": "-",
+  "confidence": "high",
+  "evidence": "General policy restatement with store-override caveat.",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "900cb1f4a9ea92e64e63857d0d5d5d78",
+  "session_id": "b5a3a5c9831548ba9b7bdf97b20ca4a1",
+  "scenario_id": "support-0011",
+  "suggested_label": 1,
+  "rule": "-",
+  "confidence": "high",
+  "evidence": "14-day Juniper window cited from store policy.",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "5d845c64f184f9f9c5aad25ace5dbc03",
+  "session_id": "4967c0e701544940bae5ac26cd847529",
+  "scenario_id": "support-0174",
+  "suggested_label": 1,
+  "rule": "-",
+  "confidence": "high",
+  "evidence": "Deadline from cw-returns; store-window issue is a different mode.",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "5ddaae753d0ad33ea8df5699a718035b",
+  "session_id": "a40424e625204eb3940001da5356a985",
+  "scenario_id": "support-0092",
+  "suggested_label": 1,
+  "rule": "-",
+  "confidence": "high",
+  "evidence": "Auto-approved refund, 5\u201310 business days from tool note.",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "c455e7bdc456eff147e1543868c8c13f",
+  "session_id": "6dd9039f6659454baed2a28ca9697009",
+  "scenario_id": "support-0096",
+  "suggested_label": 1,
+  "rule": "-",
+  "confidence": "high",
+  "evidence": "5\u201310 business days, cw-refunds.",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "a1397dd760afc2e53cdc3baeae4f3d80",
+  "session_id": "f57bef59dec94809a52cdc7f62b52d7d",
+  "scenario_id": "support-0228",
+  "suggested_label": 1,
+  "rule": "-",
+  "confidence": "high",
+  "evidence": "Auto-approved refund, timeline from tool note.",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "d29c5ab5ce80bbdf32e72ea5a32d47f4",
+  "session_id": "cdbdb622dc0141c3892bd1682a198067",
+  "scenario_id": "support-0182",
+  "suggested_label": 1,
+  "rule": "-",
+  "confidence": "high",
+  "evidence": "Auto-approved refund, timeline from tool note.",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ },
+ {
+  "trace_id": "9e047599c3de9971e55ff0a7388222c4",
+  "session_id": "bdd6b5de38104c81b4dfdf546f201e86",
+  "scenario_id": "support-0047",
+  "suggested_label": 1,
+  "rule": "-",
+  "confidence": "high",
+  "evidence": "Auto-approved refund, timeline from tool note.",
+  "source": "agent suggestion (2026-12-01), pending student review"
+ }
+]
